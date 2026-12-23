@@ -1,7 +1,7 @@
 import { defineConfig } from "@trigger.dev/sdk";
 
 export default defineConfig({
-  project: "proj_qazfniqlmbbprkubfrfi",
+  project: "proj_tbuyrywpmmyicnrfqkna",
   dirs: ["./src/trigger"],
   // Max compute time per run, in seconds.
   maxDuration: 3600,
